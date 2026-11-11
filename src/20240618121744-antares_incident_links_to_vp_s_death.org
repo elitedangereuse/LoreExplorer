@@ -11,7 +11,7 @@
 Antares Incident Links to VP’s Death?
  
 The case of reporter [[id:c04cc538-f85c-4409-9751-9df8b3e56422][Elaine Boyd]] took an unexpected turn today as
-several respected newsfeeds, including the Federal Times, received
+several respected newsfeeds, including the [[id:be5df73c-519d-45ed-a541-9b70bc8ae97c][Federal Times]], received
 encrypted data packages. It is claimed that these were automatically
 sent by [[id:c04cc538-f85c-4409-9751-9df8b3e56422][Elaine Boyd]] from a public storage server with instructions to
 be delivered if newsfeeds reported her death.
