@@ -2993,6 +2993,7 @@ function iconMarkup(name) {
     expand: '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-node-plus" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M11 4a4 4 0 1 0 0 8 4 4 0 0 0 0-8M6.025 7.5a5 5 0 1 1 0 1H4A1.5 1.5 0 0 1 2.5 10h-1A1.5 1.5 0 0 1 0 8.5v-1A1.5 1.5 0 0 1 1.5 6h1A1.5 1.5 0 0 1 4 7.5zM11 5a.5.5 0 0 1 .5.5v2h2a.5.5 0 0 1 0 1h-2v2a.5.5 0 0 1-1 0v-2h-2a.5.5 0 0 1 0-1h2v-2A.5.5 0 0 1 11 5M1.5 7a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 .5.5h1a.5.5 0 0 0 .5-.5v-1a.5.5 0 0 0-.5-.5z"/></svg>',
     filter: '<svg viewBox="0 0 24 24" focusable="false"><path d="M4 6h16M7 12h10M10 18h4"/></svg>',
     path: '<svg viewBox="0 0 24 24" focusable="false"><circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><circle cx="18" cy="18" r="2"/><path d="M8 17l8-9M8 18h8"/></svg>',
+    link: '<svg viewBox="0 0 24 24" focusable="false"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>',
   };
   const filledIcons = new Set(["localGraph", "expand"]);
   const classes = [
@@ -5150,6 +5151,54 @@ function renderNoteBookmarkButton(node) {
   `;
 }
 
+function shareUrlForNode(nodeId) {
+  // Static per-node page carrying Open Graph tags, so chat apps can preview it.
+  // It redirects visitors to "#node=<id>" in the explorer.
+  const base = `${window.location.origin}${window.location.pathname}`;
+  return new URL(`n/${encodeURIComponent(nodeId)}.html`, base).href;
+}
+
+async function copyShareLink(button, nodeId) {
+  const url = shareUrlForNode(nodeId);
+  let copied = false;
+  try {
+    await navigator.clipboard.writeText(url);
+    copied = true;
+  } catch (error) {
+    copied = false;
+  }
+  if (!copied) {
+    window.prompt("Copy this link:", url);
+    return;
+  }
+  const label = button.getAttribute("aria-label");
+  button.classList.add("is-active");
+  button.setAttribute("aria-label", "Link copied");
+  button.title = "Link copied";
+  window.setTimeout(() => {
+    button.classList.remove("is-active");
+    button.setAttribute("aria-label", label);
+    button.title = "Copy share link";
+  }, 1500);
+}
+
+function renderNoteShareButton(node) {
+  if (node.isCustom) {
+    return "";
+  }
+  return `
+    <button
+      type="button"
+      class="toolbar-icon-button"
+      data-copy-share-link="${escapeHtml(node.id)}"
+      aria-label="Copy share link for ${escapeHtml(node.title)}"
+      title="Copy share link"
+    >
+      ${iconMarkup("link")}
+    </button>
+  `;
+}
+
 function renderNoteTitleActions(node) {
   const canOpenLocalGraph = canOpenLocalGraphForNode(node.id);
   const canExpandNeighbors = canExpandNeighborsForNode(node.id);
@@ -5195,6 +5244,7 @@ function renderNoteTitleActions(node) {
         ${iconMarkup("expand")}
       </button>
       ${renderNoteBookmarkButton(node)}
+      ${renderNoteShareButton(node)}
       ${deleteCustomNodeButton}
     </div>
   `;
@@ -7189,6 +7239,12 @@ function bindEvents() {
     if (bookmarkButton) {
       event.preventDefault();
       toggleBookmark(bookmarkButton.dataset.toggleBookmark);
+      return;
+    }
+    const shareButton = event.target.closest("[data-copy-share-link]");
+    if (shareButton) {
+      event.preventDefault();
+      copyShareLink(shareButton, shareButton.dataset.copyShareLink);
       return;
     }
     const openLocalGraphButton = event.target.closest("[data-open-local-graph]");
