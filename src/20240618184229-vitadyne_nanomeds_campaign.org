@@ -12,10 +12,10 @@ Professor [[id:c39e36c5-83ba-4e22-8dc1-c5705b33910a][Katrien Rook]] of [[id:77d8
 
 In a statement, Professor Rook said:
 
-“[[id:77d8c368-863a-42f1-af95-99fc0b7bd5c3][Vitadyne Labs]] lacks the infrastructure to mass-produce nanomedicines, so we have invited two pharmaceutical companies to bid for a distribution licence. The company that puts forward the most convincing proposal will secure the contract.”
+“[[id:77d8c368-863a-42f1-af95-99fc0b7bd5c3][Vitadyne Labs]] lacks the infrastructure to mass-produce [[id:48abe2da-a817-4ee7-8f2e-62078a4583d2][nanomedicines]], so we have invited two pharmaceutical companies to bid for a distribution licence. The company that puts forward the most convincing proposal will secure the contract.”
 
-The companies in question are [[id:d8c4bbec-5bea-43d7-bad6-0ec97600cac3][Neomedical Industries]], which supplies Alliance and independent systems, and the Vandermeer Corporation, which operates exclusively within Federal space. Both have requested advanced medicines, computer components and auto fabricators for the construction of nanomed manufacturing plants.
+The companies in question are [[id:d8c4bbec-5bea-43d7-bad6-0ec97600cac3][Neomedical Industries]], which supplies Alliance and independent systems, and the [[id:936e92b0-10be-4fb9-82d4-b5452e1c0b4f][Vandermeer Corporation]], which operates exclusively within Federal space. Both have requested advanced medicines, computer components and auto fabricators for the construction of nanomed manufacturing plants.
 
-Deliveries for [[id:d8c4bbec-5bea-43d7-bad6-0ec97600cac3][Neomedical Industries]] should be made to Alignak Jet Legal and Co at Piserchia Port in Alignak while shipments for the Vandermeer Corporation should be delivered to the Liberals of Kuma at [[id:2ad9d91c-0e3a-4d7b-837e-4d2509907f4d][Elion Dock]] in Kuma.
+Deliveries for [[id:d8c4bbec-5bea-43d7-bad6-0ec97600cac3][Neomedical Industries]] should be made to Alignak Jet Legal and Co at [[id:dc19693c-6ca6-4b04-96ad-05d3e7c071e5][Piserchia Port]] in [[id:a136e7ab-f9ae-4ff4-ba11-2382948459c1][Alignak]] while shipments for the [[id:936e92b0-10be-4fb9-82d4-b5452e1c0b4f][Vandermeer Corporation]] should be delivered to the Liberals of Kuma at [[id:2ad9d91c-0e3a-4d7b-837e-4d2509907f4d][Elion Dock]] in [[id:3b541e0f-dc88-4bf7-abc5-4b8f2b54c6d3][Kuma]].
 
 The competing initiatives begin on the 24th of January 3305. If either campaign meets its target earlier than planned, that campaign will end immediately.

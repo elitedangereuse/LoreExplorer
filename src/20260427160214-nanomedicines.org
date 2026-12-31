@@ -3,7 +3,8 @@
 :ROAM_REFS: https://inara.cz/elite/commodity/10241/
 :END:
 #+title: Nanomedicines
-#+filetags: :Commodity:rare:
+#+filetags: :3304:3305:3306:Commodity:rare:
 
 Sold as a rare commodity at [[id:2ad9d91c-0e3a-4d7b-837e-4d2509907f4d][Elion Dock]], [[id:3b541e0f-dc88-4bf7-abc5-4b8f2b54c6d3][Kuma]].
 
+Developed from Utopian pharmaceuticals by [[id:77d8c368-863a-42f1-af95-99fc0b7bd5c3][Vitadyne Labs]], which announced them in December 3304 ([[id:4762060c-7205-44ad-8800-cf0c419fe95d][New Nanomedicine Announced]]). After [[id:05ab22a7-9952-49a3-bdc0-45094cdaff6a][Pranav Antal]] of [[id:058a658d-e1ce-4364-a92b-b9607495c73f][Utopia]] revealed their origin, [[id:c39e36c5-83ba-4e22-8dc1-c5705b33910a][Katrien Rook]] stated that the originals had been recovered as salvage from a crashed Utopian transport ship ([[id:d068d2f4-03ef-49d0-ade6-d2290aae0bfd][Vitadyne Admits Nanomeds of Utopian Origin]]). The [[id:50320afd-f184-4f90-a94b-802400bb39a8][Interstellar Health Organisation]] approved them as a legal medical product in January 3305, on condition that distribution be handled by an established pharmaceutical company ([[id:4ea43779-48eb-44fc-83aa-42c8b55b4afd][Vitadyne Nanomedicines Gain Legal Approval]]). The licence was contested by [[id:d8c4bbec-5bea-43d7-bad6-0ec97600cac3][Neomedical Industries]] and the [[id:936e92b0-10be-4fb9-82d4-b5452e1c0b4f][Vandermeer Corporation]] ([[id:985832d7-0bb0-4ecf-b37a-61bc33dfca12][Vitadyne Nanomeds Campaign]]); the Vandermeer Corporation won it, and distribution from Kuma began in June 3306 ([[id:7eb18cef-e9ca-4a9f-ac4c-ea0816977ff0][Vitadyne Nanomedicines Reach Galactic Market]]).

@@ -1,0 +1,8 @@
+:PROPERTIES:
+:ID:       dc19693c-6ca6-4b04-96ad-05d3e7c071e5
+:END:
+#+title: Piserchia Port
+#+filetags: :3305:Station:
+
+[[id:a136e7ab-f9ae-4ff4-ba11-2382948459c1][Alignak]]
+Delivery point for [[id:d8c4bbec-5bea-43d7-bad6-0ec97600cac3][Neomedical Industries]]'s January 3305 nanomedicine licence campaign ([[id:985832d7-0bb0-4ecf-b37a-61bc33dfca12][Vitadyne Nanomeds Campaign]]; [[id:e4511f8b-c78f-445f-b15c-9b7f0b7e3760][Vitadyne Campaign Ends]]).

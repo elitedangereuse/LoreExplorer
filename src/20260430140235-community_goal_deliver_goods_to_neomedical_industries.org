@@ -7,7 +7,7 @@
 
 * Location
 
-Piserchia Port | Alignak
+[[id:dc19693c-6ca6-4b04-96ad-05d3e7c071e5][Piserchia Port]] | [[id:a136e7ab-f9ae-4ff4-ba11-2382948459c1][Alignak]]
 
 * Objective
 
@@ -38,23 +38,23 @@ establish a new pharmaceutical production facility.
 
 In a statement, Professor Rook said:
 
-"[[id:77d8c368-863a-42f1-af95-99fc0b7bd5c3][Vitadyne Labs]] lacks the infrastructure to mass-produce nanomedicines,
+"[[id:77d8c368-863a-42f1-af95-99fc0b7bd5c3][Vitadyne Labs]] lacks the infrastructure to mass-produce [[id:48abe2da-a817-4ee7-8f2e-62078a4583d2][nanomedicines]],
 so we have invited two pharmaceutical companies to bid for a
 distribution licence. The company that puts forward the most convincing
 proposal will secure the contract."
 
 The companies in question are [[id:d8c4bbec-5bea-43d7-bad6-0ec97600cac3][Neomedical Industries]], which supplies
-[[id:2506edb2-fef4-4723-85c6-02482635229d][Alliance]] and independent systems, and the Vandermeer Corporation, which
+[[id:2506edb2-fef4-4723-85c6-02482635229d][Alliance]] and independent systems, and the [[id:936e92b0-10be-4fb9-82d4-b5452e1c0b4f][Vandermeer Corporation]], which
 operates exclusively within Federal space. Both have requested advanced
 medicines, computer components and auto fabricators for the construction
 of nanomed manufacturing plants.
 
 Deliveries for [[id:d8c4bbec-5bea-43d7-bad6-0ec97600cac3][Neomedical Industries]] should be made to Alignak Jet Legal
-& Co at Piserchia Port in the Alignak system.
+& Co at [[id:dc19693c-6ca6-4b04-96ad-05d3e7c071e5][Piserchia Port]] in the [[id:a136e7ab-f9ae-4ff4-ba11-2382948459c1][Alignak]] system.
 
 To be eligible for rewards you must sign up as an active participant
 before delivering [[id:5af29dcf-3079-46c2-a594-d2559c830744][Advanced Medicines]], [[id:66b0f0aa-4387-46f9-9abe-a3dbe1033c6f][Computer Components]] and Auto
-Fabricators to Piserchia Port in the Alignak system.
+Fabricators to [[id:dc19693c-6ca6-4b04-96ad-05d3e7c071e5][Piserchia Port]] in the [[id:a136e7ab-f9ae-4ff4-ba11-2382948459c1][Alignak]] system.
 
 Be aware that faction-state changes and other disruptive events can
 negatively impact markets and station services, and could prevent the
