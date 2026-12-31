@@ -1,0 +1,7 @@
+:PROPERTIES:
+:ID:       7e084450-f540-4d9b-adc2-4f3a85d13055
+:END:
+#+title: Sanguineous Rim
+#+filetags: :Region:3312:
+
+A region on the fringes of the Milky Way. In July 3312 [[id:91b3e6e1-62aa-4d85-a93a-1d64765a8729][Vista Genomics]] and [[id:273d7834-fe3f-4b12-b045-d5d8a62e719a][Faulcon DeLacy]] launched an exploration initiative to assess genetic diversity across the region, offering bonus payouts for biological samples found there and calling on pilots to test the [[id:0898d968-5b87-4f4b-95d6-346fcfc1ffcf][Nomad]]. Participants registered at [[id:1a4bc94c-fe0d-4efb-8391-3f2446f54cda][The Magrathea]] in [[id:cafc13ca-56fd-45ba-b3b1-aef15f4410f0][HD 232819]] ([[id:e6ba5ca4-fe9b-4afa-975c-7a29442613bb][Vista Genomics Seeks Exploration Data From Sanguineous Rim]]).

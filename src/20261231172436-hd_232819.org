@@ -1,0 +1,8 @@
+:PROPERTIES:
+:ID:       cafc13ca-56fd-45ba-b3b1-aef15f4410f0
+:ROAM_REFS: https://edgis.elitedangereuse.fr/static/sysmap.html?system=HD+232819
+:END:
+#+title: HD 232819
+#+filetags: :3312:System:
+
+Location of the research megaship [[id:1a4bc94c-fe0d-4efb-8391-3f2446f54cda][The Magrathea]], where pilots registered for the 3312 [[id:91b3e6e1-62aa-4d85-a93a-1d64765a8729][Vista Genomics]] exploration initiative in the [[id:7e084450-f540-4d9b-adc2-4f3a85d13055][Sanguineous Rim]] ([[id:e6ba5ca4-fe9b-4afa-975c-7a29442613bb][Vista Genomics Seeks Exploration Data From Sanguineous Rim]]).

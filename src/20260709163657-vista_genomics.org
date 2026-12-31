@@ -2,7 +2,7 @@
 :ID:       91b3e6e1-62aa-4d85-a93a-1d64765a8729
 :END:
 #+title: Vista Genomics
-#+filetags: :3311:Corporation:Exobiology:
+#+filetags: :3311:3312:Corporation:Exobiology:
 
 Vista Genomics is an exobiology company that purchases and analyses genetic data collected by independent pilots. Its services support [[id:639e4adf-a977-44b2-ad57-dbc51fe83e36][exobiology]] by buying completed [[id:70557ed0-463a-4cb3-99a8-379ab456e61a][Biological Sample]] data gathered with the [[id:cacdbf9c-073f-4a50-ba65-4ab16938c6a4][Genetic Sampler]]. [[id:965028b5-8dce-4fa9-a9b7-517d24942432][Vista Genomics Boosts Biodata Payouts]]
 
@@ -13,3 +13,5 @@ Vista Genomics services were added to all six [[id:97a8c7e5-9399-4ebe-9457-8029c
 In 3308 the company increased payouts for biodata and reportedly offered to share its genetic database with the team working alongside [[id:8f63442a-1f38-457d-857a-38297d732a90][Professor Ishmael Palin]] during the approach of the Thargoid anomalies and the wider [[id:09343513-2893-458e-a689-5865fdc32e0a][Thargoid]] threat. [[id:965028b5-8dce-4fa9-a9b7-517d24942432][Vista Genomics Boosts Biodata Payouts]] [[id:55980165-99c6-416f-a9cd-fd71c805a53d][Public Unnerved by Palin Announcement]]
 
 In 3311, Vista Genomics services accepted survey data from [[id:64e3ad83-30b5-41fc-bde5-8eb63c38ab83][HIP 87621]] at [[id:c3b39668-e5bc-48d7-ab11-fc031e720fd2][Exogene Sciences]], and confirmed [[id:2025d30d-570c-4b01-bde9-116e0f1e4080][Radicoida unica]] as a wholly unique species. [[id:af40c040-ed0a-4d5d-8e0c-291552e7c2dc][Pilots' Federation Members Enter HIP 87621]]
+
+In July 3312 Vista Genomics partnered with [[id:273d7834-fe3f-4b12-b045-d5d8a62e719a][Faulcon DeLacy]] on an exploration initiative to assess genetic diversity across the [[id:7e084450-f540-4d9b-adc2-4f3a85d13055][Sanguineous Rim]], paying a bonus for biological samples found there. Pilots registered at [[id:1a4bc94c-fe0d-4efb-8391-3f2446f54cda][The Magrathea]] in [[id:cafc13ca-56fd-45ba-b3b1-aef15f4410f0][HD 232819]]. [[id:e6ba5ca4-fe9b-4afa-975c-7a29442613bb][Vista Genomics Seeks Exploration Data From Sanguineous Rim]]

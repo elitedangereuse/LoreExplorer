@@ -1,0 +1,8 @@
+:PROPERTIES:
+:ID:       1a4bc94c-fe0d-4efb-8391-3f2446f54cda
+:ROAM_ALIASES: Magrathea
+:END:
+#+title: The Magrathea
+#+filetags: :Megaship:3312:
+
+Research [[id:33517223-1f8d-4588-be65-6c10edc9118f][megaship]] in [[id:cafc13ca-56fd-45ba-b3b1-aef15f4410f0][HD 232819]]. In July 3312 it served as the registration point for the [[id:91b3e6e1-62aa-4d85-a93a-1d64765a8729][Vista Genomics]] and [[id:273d7834-fe3f-4b12-b045-d5d8a62e719a][Faulcon DeLacy]] exploration initiative in the [[id:7e084450-f540-4d9b-adc2-4f3a85d13055][Sanguineous Rim]] ([[id:e6ba5ca4-fe9b-4afa-975c-7a29442613bb][Vista Genomics Seeks Exploration Data From Sanguineous Rim]]).
