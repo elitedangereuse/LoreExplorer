@@ -61,6 +61,11 @@ AUDIO_SUFFIXES = {
     ".webm",
 }
 LIST_ITEM_RE = re.compile(r"^(\s*)([-+*]|\d+[.)])\s+(.*)$")
+SITE_NAME = "Elite Dangerous Lore Explorer"
+DEFAULT_SITE_URL = "https://elitedangereuse.github.io/LoreExplorer/"
+SHARE_DIR_NAME = "n"
+SHARE_DESCRIPTION_LIMIT = 200
+PREVIEW_MIN_PARAGRAPH = 40
 
 
 @dataclass
@@ -79,6 +84,7 @@ class Note:
     color: str = "#5dade2"
     snippet: str = ""
     search_content: str = ""
+    preview_text: str = ""
     community: str = ""
     refs: list[str] = field(default_factory=list)
 
@@ -104,6 +110,11 @@ def parse_args() -> argparse.Namespace:
     )
     parser.add_argument(
         "--out-dir", default="build/site", help="Output directory"
+    )
+    parser.add_argument(
+        "--site-url",
+        default=DEFAULT_SITE_URL,
+        help="Public base URL of the site, used for absolute share-page URLs",
     )
     return parser.parse_args()
 
@@ -823,6 +834,9 @@ def render_org_note(note: Note) -> str:
     list_entries: list[tuple[int, str, str]] = []
     quote_lines: list[str] = []
     plain_text_lines: list[str] = []
+    # Body paragraphs only (no headings, dates or one-word lines), for
+    # link-preview descriptions.
+    preview_lines: list[str] = []
     in_quote = False
 
     def flush_paragraph() -> None:
@@ -833,12 +847,12 @@ def render_org_note(note: Note) -> str:
             part.strip() for part in paragraph_lines if part.strip()
         )
         if text:
-            plain_text_lines.append(strip_org_markup(text))
-            css_class = (
-                "note-date"
-                if re.fullmatch(r"/[^/]+/", text)
-                else "note-paragraph"
-            )
+            plain_text = strip_org_markup(text)
+            plain_text_lines.append(plain_text)
+            is_date = re.fullmatch(r"/[^/]+/", text) is not None
+            if not is_date and len(plain_text) >= PREVIEW_MIN_PARAGRAPH:
+                preview_lines.append(plain_text)
+            css_class = "note-date" if is_date else "note-paragraph"
             blocks.append(
                 f'<p class="{css_class}">{apply_inline_markup(text)}</p>'
             )
@@ -917,6 +931,7 @@ def render_org_note(note: Note) -> str:
     snippet_source = " ".join(plain_text_lines)
     note.snippet = snippet_source[:240].strip()
     note.search_content = snippet_source.strip()
+    note.preview_text = " ".join(preview_lines).strip()
 
     alias_html = ""
     if note.aliases:
@@ -963,9 +978,72 @@ def write_text_atomic(path: Path, content: str) -> None:
     temp_path.replace(path)
 
 
+def share_description(note: Note) -> str:
+    """Return a short plain-text summary for link previews."""
+    text = " ".join((note.preview_text or note.search_content).split())
+    if not text:
+        return f"{note.title}, a note in the {SITE_NAME}."
+    if len(text) <= SHARE_DESCRIPTION_LIMIT:
+        return text
+    cut = text[:SHARE_DESCRIPTION_LIMIT]
+    space = cut.rfind(" ")
+    if space > SHARE_DESCRIPTION_LIMIT // 2:
+        cut = cut[:space]
+    return cut.rstrip(" ,.;:") + "…"
+
+
+def render_share_page(note: Note, site_url: str) -> str:
+    """Render a static page carrying Open Graph tags for one node.
+
+    Link-preview bots (Discord, WhatsApp, Slack...) do not run JavaScript and
+    never see the URL fragment, so "#node=<id>" links all preview as the home
+    page. This page gives each node its own crawlable URL, then sends human
+    visitors on to the explorer with a script redirect (not a meta refresh,
+    which some bots follow back to the generic home page).
+    """
+    title = html.escape(note.title)
+    description = html.escape(share_description(note))
+    share_url = html.escape(
+        f"{site_url}{SHARE_DIR_NAME}/{note.node_id}.html"
+    )
+    target = f"../#node={note.node_id}"
+    return f"""<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title} | {SITE_NAME}</title>
+    <meta name="description" content="{description}" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="{SITE_NAME}" />
+    <meta property="og:title" content="{title}" />
+    <meta property="og:description" content="{description}" />
+    <meta property="og:url" content="{share_url}" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="{title}" />
+    <meta name="twitter:description" content="{description}" />
+    <link rel="canonical" href="{share_url}" />
+    <link rel="icon" href="../favicon.ico" sizes="any" />
+    <script>window.location.replace({json.dumps(target)});</script>
+  </head>
+  <body>
+    <h1>{title}</h1>
+    <p>{description}</p>
+    <p><a href="{html.escape(target)}">Open in the {SITE_NAME}</a></p>
+  </body>
+</html>
+"""
+
+
 def build_site(
-    db_path: Path, src_dir: Path, site_dir: Path, out_dir: Path
+    db_path: Path,
+    src_dir: Path,
+    site_dir: Path,
+    out_dir: Path,
+    site_url: str = DEFAULT_SITE_URL,
 ) -> None:
+    if not site_url.endswith("/"):
+        site_url += "/"
     out_dir.mkdir(parents=True, exist_ok=True)
     shutil.copytree(site_dir, out_dir, dirs_exist_ok=True)
     # Copy note-local media directories referenced by org file links.
@@ -983,6 +1061,8 @@ def build_site(
     notes_dir = out_dir / "notes"
     notes_dir.mkdir(parents=True, exist_ok=True)
     written_note_names: set[str] = set()
+    share_dir = out_dir / SHARE_DIR_NAME
+    share_dir.mkdir(parents=True, exist_ok=True)
 
     node_payload = []
     community_payload = []
@@ -997,6 +1077,9 @@ def build_site(
         note_name = f"{note.node_id}.html"
         written_note_names.add(note_name)
         write_text_atomic(notes_dir / note_name, rendered_html)
+        write_text_atomic(
+            share_dir / note_name, render_share_page(note, site_url)
+        )
 
         node_payload.append(
             {
@@ -1196,9 +1279,10 @@ def build_site(
     )
     write_json(out_dir / "data" / "meta.json", meta_payload)
 
-    for stale_note in notes_dir.glob("*.html"):
-        if stale_note.name not in written_note_names:
-            stale_note.unlink()
+    for stale_dir in (notes_dir, share_dir):
+        for stale_note in stale_dir.glob("*.html"):
+            if stale_note.name not in written_note_names:
+                stale_note.unlink()
 
 
 def main() -> None:
@@ -1208,6 +1292,7 @@ def main() -> None:
         src_dir=Path(args.src_dir),
         site_dir=Path(args.site_dir),
         out_dir=Path(args.out_dir),
+        site_url=args.site_url,
     )
 
 
