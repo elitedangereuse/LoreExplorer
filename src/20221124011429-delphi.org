@@ -22,7 +22,7 @@ Thargoids. Aegis Research's headquarters was the [[id:83cc5ab9-e42c-4049-b6ed-08
 Since the onset of the [[id:9a246121-0c2e-4f21-9877-ee333d6b0d6c][Second Thargoid War]], [[id:846bfbc7-75e7-4d8d-8716-7fe0346026f4][Delphi]] has been a hotbed
 of Thargoid activity; the wreckage of various [[id:594f1645-06bb-4327-b737-cb0e87cc6c73][Bulk Cruiser Megaships]]
 lies strewn across the system, and The Oracle notably suffered an
-attack on December 14, 3303. The Sentinel, a Military [[id:2e6601b2-93e0-4748-8182-938fbb3454ad][Installation]],
+attack on December 14, 3303. The Sentinel, a [[id:bc7e81d2-d06e-4649-aa32-caa07f2438bf][Military Installation]],
 was completed on June 28, 3304 to help [[id:846bfbc7-75e7-4d8d-8716-7fe0346026f4][Delphi]] better defend itself
 against external military incursions.
 

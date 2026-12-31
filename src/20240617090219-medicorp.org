@@ -6,4 +6,4 @@
 
 Player faction
 
-[[file:/img/factions/medicorp.png]]
+[[file:img/factions/medicorp.png]]

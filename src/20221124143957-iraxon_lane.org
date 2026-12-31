@@ -32,8 +32,8 @@ Salvation may have won the superpowers’ trust, but perhaps we can
 prove that trust is misplaced.
 #+end_quote
 
-[[file:/img/salvation/alba_tesreau.jpg]]
-[[file:/img/salvation/alba_tesreau2.jpg]]
+[[file:img/salvation/alba_tesreau.jpg]]
+[[file:img/salvation/alba_tesreau2.jpg]]
 
 #+begin_quote
 AZIMUTH CONTRACT 1/5
@@ -121,4 +121,4 @@ Our rivals such as Pharmasapian cannot be trusted with this task. They lack the 
 If I must be humanity’s salvation, then so be it.
 #+end_quote
 
-[[file:/img/salvation/iraxon_lane.png]]
+[[file:img/salvation/iraxon_lane.png]]
