@@ -14,7 +14,7 @@ systems:
 
 “Colonia. A place that few ever see, which exists following a computer
 malfunction. The famed [[id:935880a2-d4fb-4d27-ad48-0f95112ee0fe][Jaques Station]] suffered a mis-jump on its
-scheduled journey to [[id:80ea667a-62b4-4082-bed0-ce253d76869b][Beagle Point]], relocating some 22,000 light years
+scheduled journey to [[id:da49a702-3bb4-4dd7-9adf-29188adb2801][Beagle Point]], relocating some 22,000 light years
 from [[id:6ace5ab9-af2a-4ad7-bb52-6059c0d3ab4a][Sol]]. The subsequent rescue effort led to the establishment of the
 first permanent base in what is now considered a new frontier for
 [[id:4dfd1a40-8f9b-4f66-9c90-971e253a3fe1][humanity]].”
