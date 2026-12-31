@@ -3,6 +3,8 @@
 :ROAM_ALIASES: "Professor Frank Raddix"
 :END:
 #+title: Frank Raddix
-#+filetags: :Individual:
+#+filetags: :3311:3312:Individual:
 
 Professor who publicly appealed for help locating his partner [[id:959e9163-c6dc-41ae-913f-67f0a317c53f][Terri Tora]] after her disappearance around [[id:64e3ad83-30b5-41fc-bde5-8eb63c38ab83][HIP 87621]] in 3311.
+
+In July 3312 he met Tora at [[id:c3b39668-e5bc-48d7-ab11-fc031e720fd2][Exogene Sciences]] after her release by the [[id:1133e15f-59dd-42b3-aaa9-12a0bf3a3287][October Consortium]], and the pair departed under October Accord escort ([[id:b23d1eb9-e3f0-4e14-b358-39a91babe8f9][Terri Tora Released by October Consortium in Surprise Move]]).
