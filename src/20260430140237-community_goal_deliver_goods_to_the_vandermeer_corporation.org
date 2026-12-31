@@ -44,7 +44,7 @@ distribution licence. The company that puts forward the most convincing
 proposal will secure the contract."
 
 The companies in question are [[id:d8c4bbec-5bea-43d7-bad6-0ec97600cac3][Neomedical Industries]], which supplies
-[[id:2506edb2-fef4-4723-85c6-02482635229d][Alliance]] and independent systems, and the [[id:936e92b0-10be-4fb9-82d4-b5452e1c0b4f][Vandermeer Corporation]], which
+Alliance and independent systems, and the [[id:936e92b0-10be-4fb9-82d4-b5452e1c0b4f][Vandermeer Corporation]], which
 operates exclusively within Federal space. Both have requested advanced
 medicines, computer components and auto fabricators for the construction
 of nanomed manufacturing plants.

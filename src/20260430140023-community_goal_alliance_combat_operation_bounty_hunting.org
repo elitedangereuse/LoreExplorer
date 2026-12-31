@@ -33,7 +33,7 @@ Tier 10/10
 
 Finished
 
-[[id:1c4d53a2-d81f-4cfa-8001-eb77f2c79b5f][The Alliance]] [[id:b0b347ac-10b8-4190-8787-1557f7d4a6da][Council of Admirals]] has announced that an [[id:2506edb2-fef4-4723-85c6-02482635229d][Alliance]] convoy
+[[id:1c4d53a2-d81f-4cfa-8001-eb77f2c79b5f][The Alliance]] [[id:b0b347ac-10b8-4190-8787-1557f7d4a6da][Council of Admirals]] has announced that an Alliance convoy
 has been attacked in the Fedmich system.
 
 A rescue operation has been launched to recover Escape Pods and Wreckage
@@ -70,7 +70,7 @@ Fedmich 10: 3xLow, 1xRES
 Fedmich 12: 1xLow, 2xHaz
 
 - Bounties that count towards the goal:
-[[id:2506edb2-fef4-4723-85c6-02482635229d][Alliance]], Fedmich Electronics Partners
+Alliance, Fedmich Electronics Partners
 
 Current Participation Rewards:
 Top 5 CMDRs: 43,053,544 CR

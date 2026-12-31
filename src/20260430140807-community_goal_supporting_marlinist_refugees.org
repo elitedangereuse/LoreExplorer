@@ -35,11 +35,11 @@ Tier 3/6
 Finished
 
 An aid charity is requesting deliveries of vital supplies to help
-[[id:46536da8-abd4-461f-9bf9-b749d4fc25e1][Marlinist]] refugees that fled from the [[id:541dcfb3-93ef-40e5-9284-bf5a4f999043][Empire]] to the [[id:847b877e-8a00-4e9c-baa3-22f2a071c74b][Federation]].
+[[id:46536da8-abd4-461f-9bf9-b749d4fc25e1][Marlinist]] refugees that fled from the Empire to the Federation.
 
 Safeguard Interstellar, a humanitarian aid organisation, has announced a
 campaign to help refugees requesting political asylum in the
-[[id:847b877e-8a00-4e9c-baa3-22f2a071c74b][Federation]].
+Federation.
 
 Several Imperial factions sympathetic to Marlinism were placed under
 martial law, leading to civilians emigrating in huge numbers to Federal
@@ -49,7 +49,7 @@ also a risk of unfamiliar contagions reaching the population.
 
 [[id:ad2a739e-6229-4c8b-8ab1-f4375f5dbcc1][Noel Beaumont]], the CEO of Safeguard Interstellar, made this statement:
 
-"These ex-citizens of the [[id:541dcfb3-93ef-40e5-9284-bf5a4f999043][Empire]] have suffered at the hands of their
+"These ex-citizens of the Empire have suffered at the hands of their
 own government, and now seek freedom from persecution. Shelter, food and
 other necessities must be provided to satisfy their basic human
 rights."

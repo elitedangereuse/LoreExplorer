@@ -1,0 +1,10 @@
+:PROPERTIES:
+:ID:       85f1b96f-7e6c-4350-9f42-fe1b9453de1a
+:ROAM_ALIASES: "Dynasty Project"
+:END:
+#+title: Project Dynasty
+#+filetags: :3270:3303:
+
+A covert mission of the 3270s, called "the Dynasty Project" in the records recovered from the [[id:34f7ac72-4ef4-494f-9982-87fbeadd8086][Formidine Rift]], the Conflux and Hawkin's Gap. In February 3303 the [[id:7b48eea2-ee5f-47f9-9e14-8f5e827766b4][Children of Raxxla]] reported that a fleet had been sent to install a series of beacons in those regions, and that none of its ships returned. Shipwrecks, beacons and abandoned settlements from that time have been found there ([[id:2852c1af-e0b3-411e-940c-5d4de77c67b0][Galactic News: Children of Raxxla Release Report]]).
+
+The bulk cruiser [[id:9d439a32-70fd-4f92-b431-f2b782f0f3cb][The Zurara]] was found adrift in Syreadiae JX-F c0 in the Formidine Rift in April 3303 ([[id:56ac164e-5be3-46a7-9a07-5fd056dc0bd7][Freelance Report: Formidine Rift Discovery]]). The [[id:34f7ac72-4ef4-494f-9982-87fbeadd8086][Formidine Rift]] note identifies it as one of four secret Project Dynasty expeditions launched in 3270.

@@ -73,10 +73,10 @@ Nemgla, Sauraratec, Arapa, Lambayeque, Hisaaka, Zhongwe, Kurians, Baedi
 Di
 
 - Bounties that count towards the goal:
-[[id:6762f716-7e24-4a03-af96-2af0fd55f8c7][Kamadhenu]] [[id:11216b9a-43a6-4242-9355-1c6227e48db8][Chapterhouse of Inquisition]], [[id:541dcfb3-93ef-40e5-9284-bf5a4f999043][Empire]]
+[[id:6762f716-7e24-4a03-af96-2af0fd55f8c7][Kamadhenu]] [[id:11216b9a-43a6-4242-9355-1c6227e48db8][Chapterhouse of Inquisition]], Empire
 
 - Bounties that don't count towards the goal:
-All other local faction bounties, [[id:2506edb2-fef4-4723-85c6-02482635229d][Alliance]], [[id:847b877e-8a00-4e9c-baa3-22f2a071c74b][Federation]]
+All other local faction bounties, Alliance, Federation
 
 Top 10 CMDRs: 25,893,504Cr
 Top 10%: 23,901,696 Cr

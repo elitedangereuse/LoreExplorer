@@ -9,7 +9,7 @@
 - [[id:c6674165-eb13-47d3-ad54-796aab951892][First Thargoid War]]
 - [[id:f2fac611-d042-4abf-80f9-e5e0b5c9f4b8][Research Base]]
 - [[id:e68a5318-bd72-4c92-9f70-dcdbd59505d1][Azimuth Biochemicals]]
-- [[id:41bd6e9c-ec5f-4037-a929-5aa113f93a03][Salvation]]
+- [[id:106b62b9-4ed8-4f7c-8c5c-12debf994d4f][Salvation]]
 * Identified Personnel
 - [[id:0f1c5734-77f3-44c1-b4ce-f4ea694ad7cc][Bexley Prince]] - Chief Researcher at [[id:83b4df31-f73c-4f2f-8386-1c022b4362ce][Hollis Gateway]]
 - [[id:106b62b9-4ed8-4f7c-8c5c-12debf994d4f][Caleb Wycherley]] - Sub-contractor and vice-president of research at [[id:e68a5318-bd72-4c92-9f70-dcdbd59505d1][Azimuth Biochemicals]]

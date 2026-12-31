@@ -12,9 +12,9 @@ The [[id:7b48eea2-ee5f-47f9-9e14-8f5e827766b4][Children of Raxxla]], based in th
 
 A spokesperson for the organisation said:
 
-"There was a vast amount of data to sift through, but our analysis led to some notable discoveries in the Formidine Rift, the Conflux and Hawkin's Gap. There are indications that some kind of covert mission took place in these regions back in the 3270s. So far we have found shipwrecks, beacons and abandoned settlements dating from that time, and logs and records relating to this strange mission."
+"There was a vast amount of data to sift through, but our analysis led to some notable discoveries in the [[id:34f7ac72-4ef4-494f-9982-87fbeadd8086][Formidine Rift]], the Conflux and Hawkin's Gap. There are indications that some kind of covert mission took place in these regions back in the 3270s. So far we have found shipwrecks, beacons and abandoned settlements dating from that time, and logs and records relating to this strange mission."
 
-"It appears that a fleet was despatched, over 30 years ago, to install a series of beacons in the region. None of the ships returned to their point of origin. It seems that this mission was called 'the Dynasty Project'. The purpose of the mission isn't yet clear, but it was evidently a massive undertaking, particular given the technological limitations of the time – it would have taken a year to complete that journey 30 years ago."
+"It appears that a fleet was despatched, over 30 years ago, to install a series of beacons in the region. None of the ships returned to their point of origin. It seems that this mission was called 'the [[id:85f1b96f-7e6c-4350-9f42-fe1b9453de1a][Dynasty Project]]'. The purpose of the mission isn't yet clear, but it was evidently a massive undertaking, particular given the technological limitations of the time – it would have taken a year to complete that journey 30 years ago."
 
 The spokesperson was asked if the data supported the organisation's belief that [[id:2f09bc24-0885-4d00-9d1f-506b32464dbe][Kahina Loren]] was innocent of the attempted assassination of Admiral [[id:75daea85-5e9f-4f6f-a102-1a5edea0283c][Denton Patreus]].
 

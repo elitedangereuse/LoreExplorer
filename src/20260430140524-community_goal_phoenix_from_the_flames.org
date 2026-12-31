@@ -36,7 +36,7 @@ Finished
 The [[id:0a64d5ad-8198-427c-b059-84a18e468c53][Morrina]] system has had a rough time of late, with repeated civil
 wars and rampant criminal activity bringing the system to its knees.
 
-Now that the dust is beginning to settle, the Spinward Marches [[id:2506edb2-fef4-4723-85c6-02482635229d][Alliance]]
+Now that the dust is beginning to settle, the Spinward Marches Alliance
 Concern is stepping in to rebuild the system. The organisation has
 launched an appeal for [[id:1c200888-6acc-404b-8d9e-9ad834389782][Basic Medicines]], [[id:2f1be518-d6d9-4e2e-84ce-ea7e5d86e099][Water Purifiers]] and Power
 Generators to help those affected by recent conflicts.
@@ -56,7 +56,7 @@ released the following statement:
 
 "For the past month, the [[id:0a64d5ad-8198-427c-b059-84a18e468c53][Morrina]] system has been embroiled in conflict
 and criminality. The galactic community stepped up to help cull the
-criminal elements ravaging the system, and the Spinward Marches [[id:2506edb2-fef4-4723-85c6-02482635229d][Alliance]]
+criminal elements ravaging the system, and the Spinward Marches Alliance
 Concern has started to repair planetary infrastructure and restore power
 to the night side of tidally locked [[id:0a64d5ad-8198-427c-b059-84a18e468c53][Morrina]] 3. But we need more supplies
 to get the system back on its feet."

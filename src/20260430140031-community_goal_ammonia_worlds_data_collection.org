@@ -37,7 +37,7 @@ Finished
 provide data on ammonia worlds for terraforming purposes.
 
 The subsidiary of [[id:aae70cda-c437-4ffa-ac0a-39703b6aa15a][Sirius Corporation]] is working in partnership with the
-[[id:2506edb2-fef4-4723-85c6-02482635229d][Alliance]] to establish colonies within the Coalsack Nebula, and to
+Alliance to establish colonies within the Coalsack Nebula, and to
 identify sites of commercial and scientific interest.
 
 Dr [[id:eb0165b3-7d95-4887-ad0c-3db012756434][Maximilian North]], [[id:c85d1251-b6f2-460f-9a24-b1aba6b14097][Sirius Atmospherics]]'s project director, outlined
@@ -45,7 +45,7 @@ the requirements:
 
 "We have developed revolutionary new terraforming procedures for
 terrestrial planets with ammonia-based atmospheres. Our collaboration
-with the [[id:2506edb2-fef4-4723-85c6-02482635229d][Alliance]] is the perfect opportunity to try and put these to
+with the Alliance is the perfect opportunity to try and put these to
 practical use, with the goal of transforming the region into a more
 human-friendly place."
 

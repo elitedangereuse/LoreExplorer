@@ -22,5 +22,5 @@ would never return after it completed its task.
 * Points of Interest
   | system            | Civilization/Allegiance | Notes                                              |
   |-------------------+-------------------------+----------------------------------------------------|
-  | Syreadiae JX-F c0 | None                    | Location of The Zurara, a Project Dynasty Megaship |
+  | Syreadiae JX-F c0 | None                    | Location of The Zurara, a [[id:85f1b96f-7e6c-4350-9f42-fe1b9453de1a][Project Dynasty]] Megaship |
    	 	

@@ -33,7 +33,7 @@ Tier 5/5
 
 Finished
 
-Thargoid vessels detected in [[id:2506edb2-fef4-4723-85c6-02482635229d][Alliance]]-controlled systems within the
+Thargoid vessels detected in Alliance-controlled systems within the
 Witch Head Enclave.
 
 The Thargoids have reappeared in the [[id:ce73c3e5-6875-480c-95a9-c146f6247bb7][Witch Head Nebula]], and are swarming
@@ -45,7 +45,7 @@ Witch Head Enclave, after a successful initiative to locate fresh
 barnacle sites. This initially triggered a hostile reaction from the
 Thargoids, but their presence was relatively low until now.
 
-Captain [[id:8b9c9a86-0ecd-47bb-870b-b12366040ea4][Warren Lamar]], head of security for the [[id:2506edb2-fef4-4723-85c6-02482635229d][Alliance]] Expeditionary
+Captain [[id:8b9c9a86-0ecd-47bb-870b-b12366040ea4][Warren Lamar]], head of security for the Alliance Expeditionary
 Pact, put out an urgent call for assistance:
 
 "If this Thargoid assault is not repelled, it may spread into a

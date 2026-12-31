@@ -39,7 +39,7 @@ previously unique ship module widely available.
 The module is a fully engineered lightweight and high capacity Class 2
 Seeker Missile Rack with thermal cascade. It was offered in October 3306
 to pilots who helped defend the [[id:0dbd55a5-68d9-45c4-9a80-b2e41f79554c][Eurybia]] system from Imperial forces. At
-the time, the [[id:541dcfb3-93ef-40e5-9284-bf5a4f999043][Empire]] suspected [[id:cb71ba02-e47b-4feb-a421-b1f2ecdce6f3][Liz Ryder]] of supplying weapons to the
+the time, the Empire suspected [[id:cb71ba02-e47b-4feb-a421-b1f2ecdce6f3][Liz Ryder]] of supplying weapons to the
 NMLA terrorist group.
 
 Ms [[id:24e2cdd2-f3f3-45fa-9140-99711e77fd17][Ryder]] has announced that her aim is to make this specially modified
