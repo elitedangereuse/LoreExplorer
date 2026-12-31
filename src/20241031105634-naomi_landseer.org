@@ -2,5 +2,6 @@
 :ID:       321b3694-38ea-481e-9899-77b5cb951f14
 :END:
 #+title: Naomi Landseer
-#+filetags: :Individual:
+#+filetags: :3312:Individual:
 
+Chairperson of [[id:906c77b7-7fe4-48c1-ace5-1265023c2ebf][Lakon Spaceways]]. In July 3312 she praised Colonia as "a beacon of human achievement in deep space" when Lakon supported the [[id:4e051187-5cd7-436a-8d84-8fc69e88a35e][Colonia Tenth Anniversary Celebrations]] ([[id:dc1580b6-decb-4c5e-a0f3-6b7c2dc29a43][Major Corporations Promote Colonia Celebrations]]).
