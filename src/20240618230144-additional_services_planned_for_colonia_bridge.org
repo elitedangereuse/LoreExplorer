@@ -20,6 +20,6 @@ The megacorp outlined its latest requirements in a press release:
 
 “The goal of the second week is to continue assembling the stations’ infrastructure, and install Pioneer Supplies, Crew Lounge and Search and Rescue services. To achieve this, performance enhancers, personal weapons and survival equipment are needed in large quantities.”
 
-“Pilots are asked to provide these at Macdonald Settlement in the [[id:eb11ab9d-aab7-4d9b-aeaf-a228ef33d4da][Alcor]] system and [[id:f37f17f1-8eb3-4598-93f7-190fe97438a1][Jaques]] Station in the [[id:ba6c6359-137b-4f86-ad93-f8ae56b0ad34][Colonia]] system. As well as guaranteeing generous reimbursements to all contributors, [[id:d9459015-dae3-4233-9eb7-a2fb11344097][Brewer Corporation]] is pleased to offer warm, white cockpit lights as an additional token of gratitude.”
+“Pilots are asked to provide these at Macdonald Settlement in the [[id:eb11ab9d-aab7-4d9b-aeaf-a228ef33d4da][Alcor]] system and [[id:935880a2-d4fb-4d27-ad48-0f95112ee0fe][Jaques Station]] in the [[id:ba6c6359-137b-4f86-ad93-f8ae56b0ad34][Colonia]] system. As well as guaranteeing generous reimbursements to all contributors, [[id:d9459015-dae3-4233-9eb7-a2fb11344097][Brewer Corporation]] is pleased to offer warm, white cockpit lights as an additional token of gratitude.”
 
 The third and fourth weeks of the project’s final phase will focus on adding further services on the [[id:97a8c7e5-9399-4ebe-9457-8029ce809303][Colonia Bridge]] starports to accommodate all pilot professions.
