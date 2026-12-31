@@ -12,7 +12,7 @@ SRV manufacturer Vodel today announced the official release of its new vehicle, 
 
 The first new mass-production model offered by the company in many years, the Scorpion is designed for combat operations and troop support. It is widely understood that Vodel’s acquisition by [[id:4a28463f-cbed-493b-9466-70cbc6e19662][Core Dynamics]] in 3305 triggered the development of the new model, with the parent company’s considerable financial resources made available to Vodel’s engineering teams.
 
-Vodel’s chief of design, Frank Endis, gave a speech at the company’s launch event at Levinson Orbital in Bhattra:
+Vodel’s chief of design, [[id:6c24f8c8-2a79-4382-90f5-250918248ddc][Frank Endis]], gave a speech at the company’s launch event at Levinson Orbital in Bhattra:
 
 “We are delighted to bring the Scorpion SRV to the market and are excited at its potential. Our marketing team anticipates huge interest from independent operatives and military forces alike, thanks to the Scorpion’s impressive specifications.”
 

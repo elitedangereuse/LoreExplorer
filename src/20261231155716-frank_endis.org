@@ -1,0 +1,7 @@
+:PROPERTIES:
+:ID:       6c24f8c8-2a79-4382-90f5-250918248ddc
+:END:
+#+title: Frank Endis
+#+filetags: :3307:3312:Individual:
+
+Ship designer. In December 3307 he was Vodel's chief of design and spoke at the launch of the Scorpion SRV ([[id:ea647b14-f52f-4eec-b08d-7fa365cf28b2][Vodel Releases Scorpion SRV]]). By June 3312 he was Chief of Design at [[id:273d7834-fe3f-4b12-b045-d5d8a62e719a][Faulcon DeLacy]], announcing the [[id:0898d968-5b87-4f4b-95d6-346fcfc1ffcf][Nomad]] ([[id:24bda9e8-8581-473e-962e-5a5f2821e7a7][Faulcon DeLacy Announces New Ship-Launched ‘Nomad’]]).
