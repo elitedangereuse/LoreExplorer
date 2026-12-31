@@ -7,11 +7,11 @@
 
 * Location
 
-Hevelius Enterprise | Dakshmandi
+Hevelius Enterprise | [[id:8f270204-b738-4c0a-abc3-2967652211dc][Dakshmandi]]
 
 * Objective
 
-Help the [[id:541dcfb3-93ef-40e5-9284-bf5a4f999043][Empire]] destroy the Emperor's Dawn outpost, and sell your
+Help the [[id:541dcfb3-93ef-40e5-9284-bf5a4f999043][Empire]] destroy the [[id:67a630ed-0b18-4651-b790-fae2ecd48a7a][Emperor's Dawn]] outpost, and sell your
 [[id:bbbc7bc6-79d7-46b7-925e-c1f882c8f25a][Combat Bonds]] at Hevelius Enterprise.
 
 * Progress
@@ -34,13 +34,13 @@ Tier 0/2
 
 Finished
 
-An Emperor's Dawn 'shadow' cell - a fallback outpost designed to
+An [[id:67a630ed-0b18-4651-b790-fae2ecd48a7a][Emperor's Dawn]] 'shadow' cell - a fallback outpost designed to
 protect the organisation's leadership in the event of a military
-defeat - has been discoveredin the Dakshmandi system. Imperial Senator
-[[id:75daea85-5e9f-4f6f-a102-1a5edea0283c][Denton Patreus]] has despatched a millitary fleet to Dakshmandi to destroy
+defeat - has been discoveredin the [[id:8f270204-b738-4c0a-abc3-2967652211dc][Dakshmandi]] system. Imperial Senator
+[[id:75daea85-5e9f-4f6f-a102-1a5edea0283c][Denton Patreus]] has despatched a millitary fleet to [[id:8f270204-b738-4c0a-abc3-2967652211dc][Dakshmandi]] to destroy
 what is thought to be the last of the insurgent's' outposts. The
 Dakshmandi Focus, on behalf of the senator, has authorized the payment
-of privateer bonds to all pilots who drive the Emperor's Dawn from
-Dakshmandi.
+of privateer bonds to all pilots who drive the [[id:67a630ed-0b18-4651-b790-fae2ecd48a7a][Emperor's Dawn]] from
+[[id:8f270204-b738-4c0a-abc3-2967652211dc][Dakshmandi]].
 
 NOTE: 25 JAN 3302 15:55. The CG's have been repaired!

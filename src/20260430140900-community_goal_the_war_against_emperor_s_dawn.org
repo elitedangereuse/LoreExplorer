@@ -7,7 +7,7 @@
 
 * Location
 
-Hevelius Enterprise | Dakshmandi
+Hevelius Enterprise | [[id:8f270204-b738-4c0a-abc3-2967652211dc][Dakshmandi]]
 
 * Objective
 
@@ -34,11 +34,11 @@ Tier 1/3
 Finished
 
 The [[id:e9becd28-9644-42aa-afc8-7bba3ce10076][Imperial Navy]] has discovered bases belonging to the seditious group
-Emperor's Dawn in the Maausk and Dakshmandi systems, and Senator Denton
+[[id:67a630ed-0b18-4651-b790-fae2ecd48a7a][Emperor's Dawn]] in the Maausk and [[id:8f270204-b738-4c0a-abc3-2967652211dc][Dakshmandi]] systems, and Senator Denton
 Patreus is mounting an operation to destroy these insurgents. Imperial
-intelligence currently believes that Emperor's Dawn was responsible for
+intelligence currently believes that [[id:67a630ed-0b18-4651-b790-fae2ecd48a7a][Emperor's Dawn]] was responsible for
 the assassination of Emperor [[id:3cb0755e-4deb-442b-898b-3f0c6651636e][Hengist Duval]], and it has made the
 eradication of this insurrectionist organisation a priority.
 
 The Dakshmandi Focus has been authorised to reward pilots who help to
-remove Emperor's Dawn from these systems.
+remove [[id:67a630ed-0b18-4651-b790-fae2ecd48a7a][Emperor's Dawn]] from these systems.

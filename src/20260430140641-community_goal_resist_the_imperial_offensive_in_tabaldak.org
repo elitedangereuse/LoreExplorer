@@ -7,11 +7,11 @@
 
 * Location
 
-Drake Orbital | Tabaldak
+Drake Orbital | [[id:56872711-9372-475a-a616-a830efe8cd7c][Tabaldak]]
 
 * Objective
 
-Earn rewards by selling Emperor's Dawn [[id:bbbc7bc6-79d7-46b7-925e-c1f882c8f25a][Combat Bonds]] at Drake Orbital
+Earn rewards by selling [[id:67a630ed-0b18-4651-b790-fae2ecd48a7a][Emperor's Dawn]] [[id:bbbc7bc6-79d7-46b7-925e-c1f882c8f25a][Combat Bonds]] at Drake Orbital
 
 * Progress
 
@@ -34,22 +34,22 @@ Tier 3/4
 Finished
 
 Senator [[id:75daea85-5e9f-4f6f-a102-1a5edea0283c][Denton Patreus]] has dispatched several squadrons of Imperial
-fighters to destroy Emperor's Dawn bases in the Namarii, Tabaldak, and
-LTT 874 systems.
-Emperor's Dawn has issued a call for aid, pledging to reward any pilots
+fighters to destroy [[id:67a630ed-0b18-4651-b790-fae2ecd48a7a][Emperor's Dawn]] bases in the [[id:de8fb17f-9fbc-46c9-a8ca-b95aa0812ee1][Namarii]], [[id:56872711-9372-475a-a616-a830efe8cd7c][Tabaldak]], and
+[[id:f8c209ea-217e-4081-a7be-ff95a7c486cf][LTT 874]] systems.
+[[id:67a630ed-0b18-4651-b790-fae2ecd48a7a][Emperor's Dawn]] has issued a call for aid, pledging to reward any pilots
 who help to resit the Imperial offensive.
 
 Note:
-scouted the Tabaldak system had found the following info about the
+scouted the [[id:56872711-9372-475a-a616-a830efe8cd7c][Tabaldak]] system had found the following info about the
 CZs....
 Tabaldak A1 (High Intensity) Tabaldak Imperial Society v.s. Tabaldak
-Emperor's Dawn
+[[id:67a630ed-0b18-4651-b790-fae2ecd48a7a][Emperor's Dawn]]
 Tabaldak A2 (High Intensity) Tabaldak Imperial Society v.s. Tabaldak
-Emperor's Dawn
+[[id:67a630ed-0b18-4651-b790-fae2ecd48a7a][Emperor's Dawn]]
 Tabaldak A3 (High Intensity) Tabaldak Blue Transport Network v.s.
 Workers of Tabaldak Progressive Party
 Tabaldak A6 (High Intensity) Tabaldak Imperial Society v.s. Tabaldak
-Emperor's Dawn
+[[id:67a630ed-0b18-4651-b790-fae2ecd48a7a][Emperor's Dawn]]
 Tabaldak B1 (Low Intensity) Tabaldak Blue Transport Network v.s. Workers
 of Tabaldak Progressive Party
 Tabaldak B4 (3 High Intensity) Tabaldak Blue Transport Network v.s.
@@ -57,6 +57,6 @@ Workers of Tabaldak Progressive Party
 Tabaldak AB 1 (1 High Intensity & 3 Low Intensity) Tabaldak Blue
 Transport Network v.s. Workers of Tabaldak Progressive Party
 Tabaldak AB 2 (3 High Intensity & 1 Low Intensity) Tabaldak Imperial
-Society v.s. Tabaldak Emperor's Dawn
+Society v.s. Tabaldak [[id:67a630ed-0b18-4651-b790-fae2ecd48a7a][Emperor's Dawn]]
 Tabaldak AB 3 (1 High Intensity & 1 Low Intensity) Tabaldak Blue
 Transport Network v.s. Workers of Tabaldak Progressive Party

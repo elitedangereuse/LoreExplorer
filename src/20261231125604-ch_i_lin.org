@@ -1,0 +1,8 @@
+:PROPERTIES:
+:ID:       b92b7afb-b00c-4a99-99d9-6687c759de36
+:ROAM_REFS: https://edgis.elitedangereuse.fr/static/sysmap.html?system=Ch%27i%20Lin
+:END:
+#+title: Ch'i Lin
+#+filetags: :3301:3302:System:
+
+[[id:67a630ed-0b18-4651-b790-fae2ecd48a7a][Emperor's Dawn]] collected [[id:7384c6bc-9ad7-48ae-9d8b-f5f03db51c20][Narcotics]] at [[id:b74fe737-f608-4e6e-b8be-a75ba12158f7][Fallows Orbital]] in this system in September 3301 ([[id:1a13849d-225f-4fb8-8354-611eada178e4][Emperor’s Dawn Issues Request for Supplies]]; [[id:135df72a-8c8f-45e0-bce5-530f1d50111b][Community Goal: Narcotics for the Ch'i Lin System]]). An Emperor's Dawn 'shadow' cell discovered in the system was destroyed in February 3302 ([[id:6c5d9e01-f581-4ba4-b8d4-59b928afc9b6][Community Goal: Emperor's Dawn 'Shadow' Cells Discovered]]; [[id:68f617dc-9785-4644-b4e8-4b4c99e22eed][Galactic News: Emperor's Dawn Shadow Cells Destroyed]]).

@@ -1,0 +1,8 @@
+:PROPERTIES:
+:ID:       8f270204-b738-4c0a-abc3-2967652211dc
+:ROAM_REFS: https://edgis.elitedangereuse.fr/static/sysmap.html?system=Dakshmandi
+:END:
+#+title: Dakshmandi
+#+filetags: :3301:3302:Empire:System:
+
+Scene of intense fighting in September 3301, when Senator [[id:75daea85-5e9f-4f6f-a102-1a5edea0283c][Denton Patreus]] launched the Imperial campaign against [[id:67a630ed-0b18-4651-b790-fae2ecd48a7a][Emperor's Dawn]] after the murder of Emperor [[id:3cb0755e-4deb-442b-898b-3f0c6651636e][Hengist Duval]] ([[id:b6eda958-0c27-458a-942b-cd1482849f79][Frontline Report: The War against Emperor’s Dawn]]; [[id:9150e7b6-83b7-4ef3-bb46-28f9442a89d7][Community Goal: The war against Emperor's Dawn]]). An Emperor's Dawn 'shadow' cell discovered in the system in January 3302 was destroyed the following month ([[id:6c5d9e01-f581-4ba4-b8d4-59b928afc9b6][Community Goal: Emperor's Dawn 'Shadow' Cells Discovered]]; [[id:59e31a5d-c793-485c-a2dc-5a30e77529fa][Community Goal: Destroy the Emperor's Dawn 'shadow' cell]]; [[id:68f617dc-9785-4644-b4e8-4b4c99e22eed][Galactic News: Emperor's Dawn Shadow Cells Destroyed]]).

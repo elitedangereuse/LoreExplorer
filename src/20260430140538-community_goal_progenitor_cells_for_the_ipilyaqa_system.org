@@ -7,11 +7,11 @@
 
 * Location
 
-Furuta Orbital | Ipilyaqa
+[[id:2df2b165-7a9a-427b-982e-984afb171964][Furuta Orbital]] | [[id:34964e91-d5b1-4c78-b0b5-53ae5ec2ccf7][Ipilyaqa]]
 
 * Objective
 
-Sell [[id:ef2cdcaf-36f7-4759-860c-4e489f48226c][Progenitor Cells]] to Furuta Orbital
+Sell [[id:ef2cdcaf-36f7-4759-860c-4e489f48226c][Progenitor Cells]] to [[id:2df2b165-7a9a-427b-982e-984afb171964][Furuta Orbital]]
 
 * Progress
 
@@ -33,8 +33,8 @@ Tier 3/6
 
 Finished
 
-The organisation known as Emperor's Dawn has issued an open contract
-for [[id:ef2cdcaf-36f7-4759-860c-4e489f48226c][Progenitor Cells]], which are to be delivered to the Ipilyaqa system.
-Emperor's Dawn has not revealed the reason for the request, but it has
+The organisation known as [[id:67a630ed-0b18-4651-b790-fae2ecd48a7a][Emperor's Dawn]] has issued an open contract
+for [[id:ef2cdcaf-36f7-4759-860c-4e489f48226c][Progenitor Cells]], which are to be delivered to the [[id:34964e91-d5b1-4c78-b0b5-53ae5ec2ccf7][Ipilyaqa]] system.
+[[id:67a630ed-0b18-4651-b790-fae2ecd48a7a][Emperor's Dawn]] has not revealed the reason for the request, but it has
 set aside considerable resources for the compensation of cooperative
 pilots.

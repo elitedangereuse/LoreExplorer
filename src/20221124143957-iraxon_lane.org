@@ -100,7 +100,7 @@ I’ve reviewed the classified documentation related to the mycoid weapon’s pa
 
 While I approve of the decision to eradicate the many Thargoids on board, communication records reveal a convoluted discussion to reach agreement on this tactic. I wonder why the decision to strike a decisive blow against our enemy was such a difficult one.
 
-Earlier today I secured a regular supply of progenitor cells. My recent brush with death served as a reminder of my own mortality, and there is far too much work to do in a typical human lifespan. The operation to fully restore my sight was a success, but has left my eye completely white.
+Earlier today I secured a regular supply of [[id:ef2cdcaf-36f7-4759-860c-4e489f48226c][progenitor cells]]. My recent brush with death served as a reminder of my own mortality, and there is far too much work to do in a typical human lifespan. The operation to fully restore my sight was a success, but has left my eye completely white.
 
 This appears to have prompted a new nickname among my staff, some of whom are now referring to me as ‘The Witch’. The wordplay is amusing, I suppose. But perhaps such a pseudonym will have its uses.
 #+end_quote

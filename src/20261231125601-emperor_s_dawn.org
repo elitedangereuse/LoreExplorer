@@ -1,0 +1,11 @@
+:PROPERTIES:
+:ID:       67a630ed-0b18-4651-b790-fae2ecd48a7a
+:END:
+#+title: Emperor's Dawn
+#+filetags: :3301:3302:Empire:Federation:Organisation:
+
+Emperor's Dawn is an insurgent organisation that sought to destabilise the Empire. Seized propaganda denounced the Emperor and called for his removal ([[id:a7f839bf-5f7b-45ae-963d-7a40b3a7690f][The Truth about Emperor’s Dawn]]), and a leaked internal statement, in which the group called itself the "Heralds of the New Imperial Age", demanded that it be free to appoint a new Emperor and that the [[id:6b539fa1-7ebe-44d3-874b-41a3bd400af9][Imperial Senate]] be disbanded. The same article says it was almost certainly responsible for the assassination of Emperor [[id:3cb0755e-4deb-442b-898b-3f0c6651636e][Hengist Duval]] ([[id:be7db47e-58af-409a-81b1-b2d6399fb63d][Emperor's Dawn: What does it stand for?]]).
+
+In September 3301, as Senator [[id:75daea85-5e9f-4f6f-a102-1a5edea0283c][Denton Patreus]] led a military campaign against it, the group appealed for [[id:ef2cdcaf-36f7-4759-860c-4e489f48226c][Progenitor Cells]] and [[id:7384c6bc-9ad7-48ae-9d8b-f5f03db51c20][Narcotics]], with delivery points in [[id:34964e91-d5b1-4c78-b0b5-53ae5ec2ccf7][Ipilyaqa]] and [[id:b92b7afb-b00c-4a99-99d9-6687c759de36][Ch'i Lin]] ([[id:1a13849d-225f-4fb8-8354-611eada178e4][Emperor’s Dawn Issues Request for Supplies]]). The progenitor cell request succeeded but the narcotics request did not ([[id:b6188893-cb56-45fd-b546-380dbfb69d30][Emperor's Dawn Appeal Meets with Mixed Response]]).
+
+Its bases in [[id:de8fb17f-9fbc-46c9-a8ca-b95aa0812ee1][Namarii]], [[id:56872711-9372-475a-a616-a830efe8cd7c][Tabaldak]] and [[id:f8c209ea-217e-4081-a7be-ff95a7c486cf][LTT 874]] were destroyed in October 3301 ([[id:6b9de795-d076-4359-81d1-96f702af185e][Empire Wins Decisive Victory]]), and its outpost in [[id:3f06f448-bf51-4e68-9e4c-34b33772af88][Kausalya]] was destroyed by Federal forces in December 3301 ([[id:cfe48e99-6d40-4603-9efc-05da03d82c07][Federation Triumphs over Emperor's Dawn]]). 'Shadow' cells later discovered in [[id:8f270204-b738-4c0a-abc3-2967652211dc][Dakshmandi]], Ipilyaqa and Ch'i Lin were destroyed in February 3302 ([[id:6c5d9e01-f581-4ba4-b8d4-59b928afc9b6][Community Goal: Emperor's Dawn 'Shadow' Cells Discovered]]; [[id:68f617dc-9785-4644-b4e8-4b4c99e22eed][Galactic News: Emperor's Dawn Shadow Cells Destroyed]]).

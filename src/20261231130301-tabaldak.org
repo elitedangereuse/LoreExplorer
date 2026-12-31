@@ -1,0 +1,8 @@
+:PROPERTIES:
+:ID:       56872711-9372-475a-a616-a830efe8cd7c
+:ROAM_REFS: https://edgis.elitedangereuse.fr/static/sysmap.html?system=Tabaldak
+:END:
+#+title: Tabaldak
+#+filetags: :3301:Empire:System:
+
+One of the [[id:67a630ed-0b18-4651-b790-fae2ecd48a7a][Emperor's Dawn]] base systems identified in October 3301 ([[id:c4cd95fa-1de1-4d61-a370-f56fc4e92ca5][More Emperor's Dawn Bases Found]]). Senator [[id:75daea85-5e9f-4f6f-a102-1a5edea0283c][Denton Patreus]] sent Imperial fleets against the bases here and in [[id:de8fb17f-9fbc-46c9-a8ca-b95aa0812ee1][Namarii]] and [[id:f8c209ea-217e-4081-a7be-ff95a7c486cf][LTT 874]] ([[id:2a30e02b-f664-40ea-a203-4af9b0d2eb21][The War against Emperor's Dawn Continues]]; [[id:9d518df8-d16e-4afd-b36a-b02c9dcf3e8d][Community Goal: The war against Emperor's Dawn continues in Tabaldak]]; [[id:3b777fd6-c1d8-4ea6-a6a5-78a2696f35e3][Community Goal: Resist the imperial offensive in Tabaldak]]), and all three bases were destroyed by 28 October 3301 ([[id:6b9de795-d076-4359-81d1-96f702af185e][Empire Wins Decisive Victory]]).

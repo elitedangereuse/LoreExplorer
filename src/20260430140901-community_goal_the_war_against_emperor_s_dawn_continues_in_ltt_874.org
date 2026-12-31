@@ -7,7 +7,7 @@
 
 * Location
 
-Parkinson Orbital | LTT 874
+Parkinson Orbital | [[id:f8c209ea-217e-4081-a7be-ff95a7c486cf][LTT 874]]
 
 * Objective
 
@@ -33,15 +33,15 @@ Tier 2/3
 
 Finished
 
-Imperial intelligence has discovered new Emperor's Dawn bases in the
-Namarii, Tabaldak and LTT 874 systems. Senator [[id:75daea85-5e9f-4f6f-a102-1a5edea0283c][Denton Patreus]], who is
-spearheading the campaign against Emperor's Dawn, has dispatched
+Imperial intelligence has discovered new [[id:67a630ed-0b18-4651-b790-fae2ecd48a7a][Emperor's Dawn]] bases in the
+[[id:de8fb17f-9fbc-46c9-a8ca-b95aa0812ee1][Namarii]], [[id:56872711-9372-475a-a616-a830efe8cd7c][Tabaldak]] and [[id:f8c209ea-217e-4081-a7be-ff95a7c486cf][LTT 874]] systems. Senator [[id:75daea85-5e9f-4f6f-a102-1a5edea0283c][Denton Patreus]], who is
+spearheading the campaign against [[id:67a630ed-0b18-4651-b790-fae2ecd48a7a][Emperor's Dawn]], has dispatched
 several squadrons of Imperial fighters to these systems. The Namarii
 Movement, Tabaldak Imperial Society and the LTT 874 [[id:541dcfb3-93ef-40e5-9284-bf5a4f999043][Empire]] Party have
 been authorised to reward pilots who help fight the insurgents.
 
 Note:
-did some scouting around in LTT 874....
+did some scouting around in [[id:f8c209ea-217e-4081-a7be-ff95a7c486cf][LTT 874]]....
 LTT 874 2 has 1 Conflict Zone (Low Intensity)
 LTT 874 4 has 3 Conflict Zones (High Intensity)
 LTT 874 7 has 1 Conflict Zone (High Intensity)

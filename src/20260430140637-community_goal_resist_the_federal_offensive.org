@@ -7,11 +7,11 @@
 
 * Location
 
-Agnesi City | Kausalya
+Agnesi City | [[id:3f06f448-bf51-4e68-9e4c-34b33772af88][Kausalya]]
 
 * Objective
 
-Help Emperor's Dawn resist the Federal [[id:04673d31-5035-4581-b189-60da2755007c][Attack]] and sell your Combat
+Help [[id:67a630ed-0b18-4651-b790-fae2ecd48a7a][Emperor's Dawn]] resist the Federal [[id:04673d31-5035-4581-b189-60da2755007c][Attack]] and sell your Combat
 Bonds at Agnesi City.
 
 * Progress
@@ -34,9 +34,9 @@ Tier 0/3
 
 Finished
 
-The [[id:847b877e-8a00-4e9c-baa3-22f2a071c74b][Federation]] has discovered an Emperor's Dawn base in the Federal
-system of Kausalya, and dispatched a military force to destroy it.
-Emperor's Dawn has responded with a call for aid, pledging to reward
+The [[id:847b877e-8a00-4e9c-baa3-22f2a071c74b][Federation]] has discovered an [[id:67a630ed-0b18-4651-b790-fae2ecd48a7a][Emperor's Dawn]] base in the Federal
+system of [[id:3f06f448-bf51-4e68-9e4c-34b33772af88][Kausalya]], and dispatched a military force to destroy it.
+[[id:67a630ed-0b18-4651-b790-fae2ecd48a7a][Emperor's Dawn]] has responded with a call for aid, pledging to reward
 any pilots who help them resist the Federal offensive.
 
 As at 13:54 GMT Sunday 13 Dec contributions total 1,151,001,821.

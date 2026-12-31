@@ -1,0 +1,8 @@
+:PROPERTIES:
+:ID:       f8c209ea-217e-4081-a7be-ff95a7c486cf
+:ROAM_REFS: https://edgis.elitedangereuse.fr/static/sysmap.html?system=LTT%20874
+:END:
+#+title: LTT 874
+#+filetags: :3301:Empire:System:
+
+One of the [[id:67a630ed-0b18-4651-b790-fae2ecd48a7a][Emperor's Dawn]] base systems identified in October 3301 ([[id:c4cd95fa-1de1-4d61-a370-f56fc4e92ca5][More Emperor's Dawn Bases Found]]). Senator [[id:75daea85-5e9f-4f6f-a102-1a5edea0283c][Denton Patreus]] sent Imperial fleets against the bases here and in [[id:de8fb17f-9fbc-46c9-a8ca-b95aa0812ee1][Namarii]] and [[id:56872711-9372-475a-a616-a830efe8cd7c][Tabaldak]] ([[id:2a30e02b-f664-40ea-a203-4af9b0d2eb21][The War against Emperor's Dawn Continues]]; [[id:90fa172d-e99f-4aa8-8070-38f746be130a][Community Goal: The war against Emperor's Dawn continues in LTT 874]]; [[id:738afb85-ea38-42fd-b693-43d22c07691a][Community Goal: Resist the imperial offensive in LTT 874]]), and all three bases were destroyed by 28 October 3301 ([[id:6b9de795-d076-4359-81d1-96f702af185e][Empire Wins Decisive Victory]]).

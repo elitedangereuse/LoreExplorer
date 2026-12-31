@@ -1,0 +1,8 @@
+:PROPERTIES:
+:ID:       3f06f448-bf51-4e68-9e4c-34b33772af88
+:ROAM_REFS: https://edgis.elitedangereuse.fr/static/sysmap.html?system=Kausalya
+:END:
+#+title: Kausalya
+#+filetags: :3301:Federation:System:
+
+Federal system where an [[id:67a630ed-0b18-4651-b790-fae2ecd48a7a][Emperor's Dawn]] base was discovered in late 3301. President [[id:02322be1-fc02-4d8b-acf6-9a9681e3fb15][Zachary Hudson]] sent a fleet that destroyed the outpost in December 3301 ([[id:cfe48e99-6d40-4603-9efc-05da03d82c07][Federation Triumphs over Emperor's Dawn]]; [[id:ef863b76-2741-4ea1-b272-a9f71a1c12af][Community Goal: Destroy the Emperor's Dawn base]]; [[id:92e9fc25-82cd-415c-8f4b-692ee6eb71c1][Community Goal: Resist the Federal offensive]]).

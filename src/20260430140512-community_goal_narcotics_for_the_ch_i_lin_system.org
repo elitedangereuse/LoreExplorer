@@ -7,11 +7,11 @@
 
 * Location
 
-Fallows Orbital | Ch'i Lin
+[[id:b74fe737-f608-4e6e-b8be-a75ba12158f7][Fallows Orbital]] | [[id:b92b7afb-b00c-4a99-99d9-6687c759de36][Ch'i Lin]]
 
 * Objective
 
-Sell [[id:7384c6bc-9ad7-48ae-9d8b-f5f03db51c20][Narcotics]] to Fallows Orbital
+Sell [[id:7384c6bc-9ad7-48ae-9d8b-f5f03db51c20][Narcotics]] to [[id:b74fe737-f608-4e6e-b8be-a75ba12158f7][Fallows Orbital]]
 
 * Progress
 
@@ -33,8 +33,8 @@ Tier 0/1
 
 Finished
 
-The organisation known as Emperor's Dawn has issued an open contract
-for [[id:7384c6bc-9ad7-48ae-9d8b-f5f03db51c20][Narcotics]], which are to be delivered to the Ch'i Lin system.
-Emperor's Dawn has not revealed the reason for the request, but it has
+The organisation known as [[id:67a630ed-0b18-4651-b790-fae2ecd48a7a][Emperor's Dawn]] has issued an open contract
+for [[id:7384c6bc-9ad7-48ae-9d8b-f5f03db51c20][Narcotics]], which are to be delivered to the [[id:b92b7afb-b00c-4a99-99d9-6687c759de36][Ch'i Lin]] system.
+[[id:67a630ed-0b18-4651-b790-fae2ecd48a7a][Emperor's Dawn]] has not revealed the reason for the request, but it has
 set aside considerable resources for the compensation of cooperative
 pilots.
