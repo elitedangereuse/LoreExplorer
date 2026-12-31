@@ -2,8 +2,10 @@
 :ID:       f37f17f1-8eb3-4598-93f7-190fe97438a1
 :END:
 #+title: Jaques
-#+filetags: :Individual:
+#+filetags: :3312:Individual:
 
-Cyborg owner of the [[id:f37f17f1-8eb3-4598-93f7-190fe97438a1][Jaques]] Station
+Cyborg owner of the [[id:935880a2-d4fb-4d27-ad48-0f95112ee0fe][Jaques Station]]
 
 Hand crafter of the [[id:7bc64134-1b44-40c6-b697-819a8bc1ae3b][Jaques Quinentian Still]]
+
+In July 3312 he and the [[id:6b6559fd-c7fa-44c9-b540-b94ddcadbd50][Colonia Council]] invited core-systems corporations to help organise the first 'Colonia Fair' for the [[id:4e051187-5cd7-436a-8d84-8fc69e88a35e][Colonia Tenth Anniversary Celebrations]] ([[id:dc1580b6-decb-4c5e-a0f3-6b7c2dc29a43][Major Corporations Promote Colonia Celebrations]]).
