@@ -1,0 +1,7 @@
+:PROPERTIES:
+:ID:       0898d968-5b87-4f4b-95d6-346fcfc1ffcf
+:END:
+#+title: Nomad
+#+filetags: :ship:3312:
+
+Ship-launched craft from [[id:273d7834-fe3f-4b12-b045-d5d8a62e719a][Faulcon DeLacy]], announced as a limited release in June 3312. It is meant to help explorers in larger ships reach planet surfaces and other locations that need tight manoeuvrability and speed. Unlike other ship-launched vessels, it can fly independently of its mothership. It comes with a Mk II Biological Scanner and a Mk II Sensor for locating biological surface signals ([[id:24bda9e8-8581-473e-962e-5a5f2821e7a7][Faulcon DeLacy Announces New Ship-Launched ‘Nomad’]]).

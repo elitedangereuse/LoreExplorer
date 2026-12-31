@@ -6,7 +6,7 @@
 #+title: Viper Mk III
 #+filetags: :ship:
 
-Faulcon DeLacy light fighter. Older sources and historical notes often
+[[id:273d7834-fe3f-4b12-b045-d5d8a62e719a][Faulcon DeLacy]] light fighter. Older sources and historical notes often
 refer to this ship family simply as the Viper.
 
 * Shipyard Stats
