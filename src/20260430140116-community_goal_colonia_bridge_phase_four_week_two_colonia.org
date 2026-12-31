@@ -46,7 +46,7 @@ The megacorp outlined its latest requirements in a press release:
 "Phase four of the [[id:97a8c7e5-9399-4ebe-9457-8029ce809303][Colonia Bridge]] project launched with a highly
 satisfactory first week. [[id:49673a62-e730-4833-9c29-dd6227e444a0][Shipments]] of coffee, emergency power cells,
 geological equipment and liquid oxygen arrived in sufficient numbers to
-ensure [[id:2fb00d7f-7234-45fa-8e3c-af685aa8f0d8][Universal Cartographics]] and Vista Genomics services were added to
+ensure [[id:2fb00d7f-7234-45fa-8e3c-af685aa8f0d8][Universal Cartographics]] and [[id:91b3e6e1-62aa-4d85-a93a-1d64765a8729][Vista Genomics]] services were added to
 all six starports."
 
 "The goal of the second week is to continue assembling the stations'

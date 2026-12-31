@@ -5,3 +5,5 @@
 #+filetags: :ship:3312:
 
 Ship-launched craft from [[id:273d7834-fe3f-4b12-b045-d5d8a62e719a][Faulcon DeLacy]], announced as a limited release in June 3312. It is meant to help explorers in larger ships reach planet surfaces and other locations that need tight manoeuvrability and speed. Unlike other ship-launched vessels, it can fly independently of its mothership. It comes with a Mk II Biological Scanner and a Mk II Sensor for locating biological surface signals ([[id:24bda9e8-8581-473e-962e-5a5f2821e7a7][Faulcon DeLacy Announces New Ship-Launched ‘Nomad’]]).
+
+In July 3312 Faulcon DeLacy partnered with [[id:91b3e6e1-62aa-4d85-a93a-1d64765a8729][Vista Genomics]] on an exploration initiative in the [[id:7e084450-f540-4d9b-adc2-4f3a85d13055][Sanguineous Rim]], calling on independent pilots to test the Nomad's capabilities across extreme terrain ([[id:e6ba5ca4-fe9b-4afa-975c-7a29442613bb][Vista Genomics Seeks Exploration Data From Sanguineous Rim]]).
