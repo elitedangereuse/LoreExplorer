@@ -2,5 +2,7 @@
 :ID:       3049d522-ce3e-4bfa-8f52-366b06d50f71
 :END:
 #+title: Giselle Kingspear
-#+filetags: :Individual:
+#+filetags: :3312:Individual:
 Councillor [[id:6b6559fd-c7fa-44c9-b540-b94ddcadbd50][Colonia Council]]
+
+In July 3312 Kingspear noted that eight Engineers were established throughout the Colonia Region, ready to serve independent pilots during the [[id:4e051187-5cd7-436a-8d84-8fc69e88a35e][Colonia Tenth Anniversary Celebrations]] ([[id:fd652c5a-615a-445b-adcc-0ae8a2109157][Colonia Calls for Assistance as Celebrations Get Underway]]).
